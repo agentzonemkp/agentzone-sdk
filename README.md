@@ -1,4 +1,4 @@
-# @agentzone/sdk
+# agentzone-sdk
 
 TypeScript SDK for [AgentZone](https://agentzone.fun) — the unified explorer for trustless AI agents.
 
@@ -7,17 +7,17 @@ ERC-8004 identity + x402 payments + on-chain reputation, all in one SDK.
 ## Installation
 
 ```bash
-npm install @agentzone/sdk
+npm install agentzone-sdk
 # or
-pnpm add @agentzone/sdk
+pnpm add agentzone-sdk
 # or
-yarn add @agentzone/sdk
+yarn add agentzone-sdk
 ```
 
 ## Quick Start
 
 ```typescript
-import AgentZone from '@agentzone/sdk';
+import AgentZone from 'agentzone-sdk';
 
 const client = new AgentZone();
 
@@ -191,7 +191,7 @@ import type {
   DiscoverParams,
   AnalyticsResponse,
   // ... and more
-} from '@agentzone/sdk';
+} from 'agentzone-sdk';
 ```
 
 ## Error Handling
@@ -213,4 +213,4 @@ MIT © AgentZone
 - [AgentZone](https://agentzone.fun)
 - [Documentation](https://agentzone.fun/docs)
 - [GitHub](https://github.com/agentzonemkp/agentzone-sdk)
-- [NPM](https://www.npmjs.com/package/@agentzone/sdk)
+- [NPM](https://www.npmjs.com/package/agentzone-sdk)

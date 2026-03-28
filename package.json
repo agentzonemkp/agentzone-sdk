@@ -1,5 +1,5 @@
 {
-  "name": "@agentzone/sdk",
+  "name": "agentzone-sdk",
   "version": "1.0.0",
   "description": "TypeScript SDK for AgentZone — unified explorer for trustless AI agents",
   "main": "./dist/index.js",
